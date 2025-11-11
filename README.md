@@ -1,4 +1,4 @@
-# Reverse Smartphone Integration for Quadruped Robots  
+# Reverse Smartphone Integration for Quadruped Robots Using ROS  
 **NYU Shanghai Capstone Project (2025)**  
 
 This project explores how a smartphone can connect with a quadruped robot (Unitree GO2) to stream GPS and IMU data through the ROS framework, enabling basic “follow-me” navigation. The goal is to investigate how mobile devices can serve as external sensor hubs to enhance robot perception and autonomy.
